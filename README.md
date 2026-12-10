@@ -7,8 +7,8 @@
 Building scalable, robust, and maintainable software systems with **3+ years of experience** in backend engineering, microservices, frontend development and server management.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-SGAURAV.ME-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://sgaurav.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-SAHITYAGAURAV4210-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gaurav-sahitya)
-[![Email](https://img.shields.io/badge/Email-works.sahitya@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gauravsahitya62@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-SAHITYAGAURAV4210-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sahityagaurav4210)
+[![Email](https://img.shields.io/badge/Email-works.sahitya@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:works.sahitya@gmail.com)
 
 </div>
 
@@ -56,6 +56,12 @@ Building scalable, robust, and maintainable software systems with **3+ years of 
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
 
+### Server Management
+![Linux Administration](https://img.shields.io/badge/Basic_Linux_Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+
 ---
 
 ## 📌 Featured Projects
@@ -83,6 +89,15 @@ Building scalable, robust, and maintainable software systems with **3+ years of 
     Live: [https://thejobnotifier.in](https://thejobnotifier.in)
 
     Repository Link: [https://github.com/works-ac/jnotifier-frontend](https://github.com/works-ac/jnotifier-frontend)
+
+---
+
+## 🏆 Certifications
+
+1. **Programming in Java** — IIT Kharagpur (NPTEL) • Silver Medal (85%) • [View Certificate](https://drive.google.com/file/d/1B2iQPaunLuH77a4udUENICZg1S7J5Mzf/view)
+2. **RabbitMQ** — Udemy • [View Certificate](https://drive.google.com/file/d/1byjlzlRNNLppVYTqtcQKHuz9WFIyr2V7/view)
+3. **SQL** — Sololearn • [View Certificate](https://drive.google.com/file/d/1Hlnuo8J0FR4gQffHnTXV2TgbpwU9HPIX/view)
+4. **Cybersecurity** — C-DAC Corp L&D Department • [View Certificate](https://drive.google.com/file/d/14dpxX6VZiiY6DJaQL5oC48EJQdwVlXi1/view)
 
 ---
 
